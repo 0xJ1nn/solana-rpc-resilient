@@ -1,6 +1,5 @@
 """Tests for the TokenBucketRateLimiter."""
 
-import asyncio
 
 import pytest
 

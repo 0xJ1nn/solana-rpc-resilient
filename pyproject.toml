@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "solana-rpc-resilient"
-version = "0.1.0"
+version = "0.1.1"
 description = "Production-grade Solana RPC client with rate limiting, circuit breaking, and provider rotation."
 readme = "README.md"
 license = "MIT"

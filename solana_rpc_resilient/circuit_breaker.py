@@ -13,9 +13,9 @@ import asyncio
 import enum
 import logging
 import time
-from typing import Any, TypeVar
+from typing import Any, TypeVar, cast
 
-from .types import Err, ErrorSeverity, Ok, RPCError, Result
+from .types import Err, ErrorSeverity, RPCError, Result
 
 logger = logging.getLogger(__name__)
 
@@ -148,7 +148,7 @@ class CircuitBreaker:
 
         if not bypass_breaker:
             await self._record_success()
-        return result
+        return cast("Result[T, RPCError]", result)
 
     # -- Internal helpers ----------------------------------------------------
 

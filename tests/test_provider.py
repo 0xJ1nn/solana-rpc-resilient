@@ -1,6 +1,5 @@
 """Tests for ProviderRegistry and ProviderRotator."""
 
-import pytest
 
 from solana_rpc_resilient import ProviderRegistry, ProviderRotator
 

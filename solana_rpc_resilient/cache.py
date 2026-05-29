@@ -12,7 +12,7 @@ import logging
 import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
-from typing import Any, TypeVar
+from typing import Any, TypeVar, cast
 
 from .types import Err, ErrorSeverity, Ok, RPCError, Result
 
@@ -91,7 +91,7 @@ class ResponseCache:
                 is_owner = True
 
         if not is_owner:
-            return await future  # type: ignore[return-value]
+            return cast("Result[T, RPCError]", await future)
 
         try:
             result = await fetch_fn()

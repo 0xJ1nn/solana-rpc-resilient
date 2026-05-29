@@ -237,7 +237,7 @@ class ResilientRPCClient:
     async def get_token_accounts(
         self,
         owner: str,
-    ) -> Result[list, RPCError]:
+    ) -> Result[dict[str, Any], RPCError]:
         """Get all SPL token accounts for an owner (Token + Token-2022)."""
         classic = await self._rpc_request(
             "getTokenAccountsByOwner",
@@ -411,7 +411,7 @@ class ResilientRPCClient:
                     _provider.url, _provider.name, method, params,
                 )
 
-            result = await self._breaker.call(
+            result: Result[Any, RPCError] = await self._breaker.call(
                 _do_call,
                 is_retriable=self._is_rate_limit,
                 bypass_breaker=bypass_breaker,
