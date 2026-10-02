@@ -5,7 +5,7 @@ Thanks for considering a contribution.
 ## Development setup
 
 ```bash
-git clone https://github.com/JinUltimate1995/solana-rpc-resilient.git
+git clone https://github.com/0xJ1nn/solana-rpc-resilient.git
 cd solana-rpc-resilient
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"

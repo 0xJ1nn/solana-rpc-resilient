@@ -5,7 +5,7 @@
 
   <br/>
 
-  <a href="https://github.com/JinUltimate1995/solana-rpc-resilient/actions"><img src="https://img.shields.io/github/actions/workflow/status/JinUltimate1995/solana-rpc-resilient/ci.yml?branch=main&style=flat-square&label=tests" /></a>
+  <a href="https://github.com/0xJ1nn/solana-rpc-resilient/actions"><img src="https://img.shields.io/github/actions/workflow/status/0xJ1nn/solana-rpc-resilient/ci.yml?branch=main&style=flat-square&label=tests" /></a>
   <a href="https://pypi.org/project/solana-rpc-resilient/"><img src="https://img.shields.io/pypi/v/solana-rpc-resilient?style=flat-square" /></a>
   <img src="https://img.shields.io/pypi/pyversions/solana-rpc-resilient?style=flat-square" />
   <img src="https://img.shields.io/badge/typed-py.typed-blue?style=flat-square" />
@@ -197,11 +197,11 @@ MIT
 
 ---
 
-## 📦 Also by JinUltimate1995
+## 📦 Also by 0xJ1nn
 
-- **[jupiter-swap-python](https://github.com/JinUltimate1995/jupiter-swap-python)** — Jupiter swap client for Python. Async. Typed.
-- **[pumpfun-python](https://github.com/JinUltimate1995/pumpfun-python)** — PumpFun bonding curve + PumpSwap AMM. Direct swaps from Python.
-- **[dexscreener-python](https://github.com/JinUltimate1995/dexscreener-python)** — DexScreener API client for Python.
+- **[jupiter-swap-python](https://github.com/0xJ1nn/jupiter-swap-python)** — Jupiter swap client for Python. Async. Typed.
+- **[pumpfun-python](https://github.com/0xJ1nn/pumpfun-python)** — PumpFun bonding curve + PumpSwap AMM. Direct swaps from Python.
+- **[dexscreener-python](https://github.com/0xJ1nn/dexscreener-python)** — DexScreener API client for Python.
 
 ---
 
