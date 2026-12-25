@@ -1,7 +1,7 @@
 <div align="center">
   <h1>solana-rpc-resilient</h1>
-  <p><strong>production-grade solana rpc client that handles the real world.</strong></p>
-  <p>rate limiting. circuit breaking. provider rotation. retry on 429. zero config.</p>
+  <p><strong>solana rpc client with failover built in.</strong></p>
+  <p>rate limiting. circuit breaking. provider rotation. retry on 429.</p>
 
   <br/>
 
@@ -15,8 +15,6 @@
 
 ---
 
-> extracted from a production solana trading system. battle-tested with millions of rpc calls.
-
 ## 🛡️ Why this library?
 
 every solana dev hits the same problems:
@@ -25,7 +23,7 @@ every solana dev hits the same problems:
 - **dead providers** — your single rpc endpoint goes down and everything stops
 - **no failover** — you hardcode one url and pray
 
-this library solves all three with zero config:
+this library handles all three:
 
 ```python
 from solana_rpc_resilient import ResilientRPCClient
@@ -44,8 +42,6 @@ async with client:
 if helius returns 429 → automatically rotates to quicknode.
 if quicknode is down → circuit breaker opens, falls back to public.
 if all providers are down → auto-recovers the healthiest one after 10s.
-
-**you never think about rpc reliability again.**
 
 ## 📦 Install
 
